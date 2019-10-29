@@ -1,1 +1,1 @@
-Welcome to the personal-wiki wiki!
+Welcome to the wiki!
