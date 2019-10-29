@@ -59,6 +59,8 @@ or
 
 
 **MATE**
+
+
 `sudo sed -i.bak '/fi/a #xrdp multiple users configuration \n mate-session \n' /etc/xrdp/startwm.sh`
 ### Step 4- Firewall permission
 * `# allow just RDP through the local firewall`
