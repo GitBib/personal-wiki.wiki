@@ -75,3 +75,35 @@ or
 
 `sudo umount $HOME/thinclient_drives`
 
+### How to Add Swap Space
+`sudo swapon --show`
+
+
+Otherwise, if you get something like below, you already have swap enabled on your machine.
+
+
+`NAME      TYPE      SIZE   USED PRIO`
+`/dev/sda3 partition   1G 906.6M   -2`
+
+01. Start by creating a file which will be used for swap:
+`sudo fallocate -l 4G /swapfile`
+_If fallocate is not installed or you get an error message saying fallocate failed: Operation not supported then use the following command to create the swap file:_
+
+
+`sudo dd if=/dev/zero of=/swapfile bs=4096 count=1048576`
+
+
+02. Only the root user should be able to write and read the swap file. Set the correct permissions by typing:
+`sudo chmod 600 /swapfile`
+
+03. Use the mkswap utility to set up a Linux swap area on the file:
+`sudo mkswap /swapfile`
+
+04. Activate the swap file using the following command:
+`sudo swapon /swapfile`
+To make the change permanent open the `/etc/fstab` file:
+`sudo nano /etc/fstab`
+and paste the following line:
+`/swapfile swap swap defaults 0 0`
+
+05. Verify that the swap is active by using either the swapon or the free command as shown below: `sudo swapon --show` and `sudo free -h`
