@@ -83,6 +83,8 @@ Otherwise, if you get something like below, you already have swap enabled on you
 
 
 `NAME      TYPE      SIZE   USED PRIO`
+
+
 `/dev/sda3 partition   1G 906.6M   -2`
 
 01. Start by creating a file which will be used for swap:
