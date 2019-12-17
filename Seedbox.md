@@ -125,4 +125,4 @@ For example, to set the swappiness value to 35, type:
 
 
 To make this parameter persistent across reboots append the following line to the _/etc/sysctl.conf_ file:
-`vm.swappiness=10`
+`vm.swappiness=35`
