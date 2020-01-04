@@ -1,0 +1,9 @@
+## duplicate key value violates unique constraint
+
+table: item
+
+primary key: id
+
+**answer:**
+
+`SELECT setval(pg_get_serial_sequence('item', 'id'), coalesce(max(id), 0)+1 , false) FROM item;`
