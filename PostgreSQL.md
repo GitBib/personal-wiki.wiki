@@ -1,8 +1,8 @@
 ## duplicate key value violates unique constraint
 
-table: item
+_table:_ item
 
-primary key: id
+_primary key:_ id
 
 **answer:**
 
