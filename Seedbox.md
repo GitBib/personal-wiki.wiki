@@ -33,6 +33,7 @@ Mediainfo , audacity, Znb, filezilla, makeMKV, mkvtoolnix, 7zip
 * `sudo apt-get install p7zip p7zip-rar`
 
 ## Installation of rdp
+http://c-nergy.be/blog/?p=14888
 ### Step 1- Install xRDP
 * `sudo apt-get update`
 * `sudo apt-get install xrdp `
